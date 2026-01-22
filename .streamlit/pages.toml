@@ -1,0 +1,9 @@
+[[pages]]
+path = "app_spf.py"
+name = "성분기준 SPF Simulator"
+icon = ":material/science:"
+
+[[pages]]
+path = "pages/app_spf_v2.py"
+name = "원료기준 SPF Simulator"
+icon = ":material/experiment:"

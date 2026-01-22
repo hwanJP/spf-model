@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(python:*)",
+      "Bash(C:Usersgoqkranaconda3python.exe:*)",
+      "Bash(/c/Users/goqkr/anaconda3/python.exe:*)"
+    ]
+  }
+}
